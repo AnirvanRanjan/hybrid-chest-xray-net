@@ -8,6 +8,8 @@ Research prototype. Not a diagnostic tool.
 
 </div>
 
+> **MIDL 2027 paper (calibration of imbalance-handling losses):** the code and run order are in [Follow-up: calibration study](#-follow-up-calibration-study) below.
+
 ---
 
 ## ⚠️ Corrected results (October 2026)
@@ -88,6 +90,8 @@ The original notebook `hybrid_chest_xray_net.ipynb` is kept for reference only. 
 `tools/make_architecture_figure.py` draws the architecture figure.
 
 ## 📉 Follow-up: calibration study
+
+**Calibration study (MIDL 2027).** This follow-up study was designed, run and analysed by Anirvan Ranjan, with Pranshu Chandra Bhushan S Negi as co-author. It is separate from the original hybrid-model paper, and its authors are only those listed here.
 
 A follow-up study uses the same pipeline to ask how imbalance-handling losses change calibration, whether post-hoc recalibration fixes it, and how NIH-fitted calibration and thresholds transfer to CheXpert. It trains DenseNet-121, Swin-B and the hybrid with BCE, weighted BCE, focal loss and ASL (`02_train.py --model densenet|swin|hybrid --loss bce|wbce|focal|asl`). Every map and threshold is fitted on NIH validation predictions; the NIH test list and CheXpert are only evaluated.
 
