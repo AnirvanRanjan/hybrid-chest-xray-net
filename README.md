@@ -10,6 +10,12 @@ Research prototype. Not a diagnostic tool.
 
 > **MIDL 2027 paper (calibration of imbalance-handling losses):** the code and run order are in [Follow-up: calibration study](#-follow-up-calibration-study) below.
 
+## About
+
+I'm [Anirvan Ranjan](https://www.linkedin.com/in/anirvanranjan), a final-year B.Tech (Hons.) Computer Science & Engineering (AI/ML) student at UPES, Dehradun, India. I work on whether medical imaging models can be trusted: leak-free evaluation, calibration, and performance across patient groups and hospitals.
+
+This project began as an attempt to beat a standard CNN with a CNN–Transformer hybrid. After I found errors in my first evaluation and re-ran everything, the hybrid didn't win. The repository now documents that corrected comparison, and the follow-up question it led to: how far can a model's predicted probabilities be trusted?
+
 ---
 
 ## ⚠️ Corrected results (October 2026)
